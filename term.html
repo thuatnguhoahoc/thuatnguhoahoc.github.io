@@ -3,23 +3,33 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Term</title>
+    <title>Tra cứu thuật ngữ</title>
     <link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
     <header>
         <small>Nhóm 3 - 10A1 - Từ điển thuật ngữ ESL môn Hóa</small>
-        <h1 id="sterm"></h1>
+        <a href="./index.html"><h1 id="title">Từ điển thuật ngữ hóa học</h1></a>
     </header>
     <main>
-    <h2 id="vterm"></h2>
-    <p id="vdef"></p>
-
-    <h2 id="eterm"></h2>
-    <p id="edef"></p>
-
-    <a id="return" href="./index.html"><h4>&lt;= quay lại</h4></a>
-
+        <div class="container">
+          <div class="left">
+              <h2 id="eterm"></h2>
+              <p id="pron"></p>
+              <h3 id="vterm"></h3>
+          </div>
+          <div class="right">
+              <img id="image">
+          </div>
+        </div>
+        <hr>
+        <p id="edef"></p>
+        <p id="vdef"></p>
+        <hr>
+        <p style="margin-top: 0px; text-decoration: underline;">Ví dụ:</p>
+        <p id="exam"></p>
+        <a id="return" href="./index.html"><h4>&lt;= quay lại</h4></a>
+    </main>
     <script src="terms.js"></script>
     <script>
         const params = new URLSearchParams(window.location.search);
@@ -27,15 +37,16 @@
         const entry = TERMS.find((item) => item.subpage === slug);
 
         if (entry) {
-            document.title = entry.sterm;
-            document.getElementById("sterm").textContent = entry.sterm;
-            document.getElementById("vterm").textContent = entry.vterm;
-            document.getElementById("vdef").textContent = entry.vdef;
             document.getElementById("eterm").textContent = entry.eterm;
+            document.getElementById("vdef").textContent = entry.vdef;
+            document.getElementById("vterm").textContent = "(" + entry.vterm + ")";
             document.getElementById("edef").textContent = entry.edef;
+            document.getElementById("pron").textContent = entry.pron;
+            document.getElementById("exam").textContent = entry.exam;
+            document.getElementById("image").src = "images/" + entry.subpage;
         } else {
             document.getElementById("sterm").textContent = "Term not found";
         }
     </script>
-</main></body>
+</body>
 </html>
