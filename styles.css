@@ -4,10 +4,16 @@ body {
     padding: 0;
     color: #111;
 }
+.title {
+    font-family: system-ui, sans-serif;
+}
 .container {
-  display: grid;
-  grid-template-columns: 5.5fr 4.5fr;
-  gap: 16px;
+    display: grid;
+    grid-template-columns: 5.5fr 4.5fr;
+    gap: 16px;
+}
+.srclink:hover {
+    text-decoration: underline;
 }
 main {
     max-width: 850px;
@@ -41,9 +47,6 @@ a {
 #return {
     color:#444;
     text-decoration: underline;
-}
-#title {
-    font-family: system-ui, sans-serif;
 }
 #eterm {
     margin-bottom: 0px;

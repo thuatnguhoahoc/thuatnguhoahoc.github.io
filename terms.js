@@ -7,7 +7,9 @@ const TERMS = [
       subpage: "fluorescent-screens",
       vdef: "Loại màn hình hoặc bề mặt có khả năng phát ra ánh sáng huỳnh quang khi được kích thích bởi các tia bức xạ như tia tử ngoại, tia X hoặc dòng điện. Được sử dụng trong thí nghiệm của Thomson và Rutherford để khám phá cấu tạo và thành phần nguyên tử.",
       edef: "A type of display or surface capable of emitting fluorescent light when stimulated by radiation such as ultraviolet rays, X-rays, or electric current; used by Thomson and Rutherford in atomic structure experiments.",
-      exam: "The electrons are accelerated toward the fluorescent screen by the high positive voltage applied to the anode."
+      exam: "The electrons are accelerated toward the fluorescent screen by the high positive voltage applied to the anode.",
+      src_link: "https://tudientiengviet.org/man-huynh-quang/",
+      src_text: "Màn huỳnh quang là gì? Từ đồng nghĩa, trái nghĩa? - Từ Điển Tiếng Việt"
     },
     {
       sterm: "Cực dương (Anode)",
@@ -17,7 +19,9 @@ const TERMS = [
       subpage: "anode",
       vdef: "Điện cực xảy ra phản ứng oxi hóa, liên quan đến việc các nguyên tử nhường electron.",
       edef: "The electrode where oxidation reactions occur, involving atoms giving up electrons.",
-      exam: "During electrolysis, negative ions move to the anode, where they lose electrons."
+      exam: "During electrolysis, negative ions move to the anode, where they lose electrons.",
+      src_link: "https://cambiendoapsuat.vn/cuc-am-cuc-duong-la-gi/#:~:text=C%C3%A1c%20anion%2C%20nguy%C3%AAn%20t%E1%BB%AD%20mang%20%C4%91i%E1%BB%87n%20t%C3%ADch%20%C3%A2m,c%E1%BB%B1c%20d%C6%B0%C6%A1ng%20v%C3%A0%20ch%E1%BA%A3y%20v%E1%BB%81%20ph%C3%ADa%20c%E1%BB%B1c%20%C3%A2m.",
+      src_text: "Cực âm cực dương là gì? Sự khác biệt cực âm và cực dương như thế nào"
     },
     {
       sterm: "Cực âm (Cathode)",
@@ -27,7 +31,9 @@ const TERMS = [
       subpage: "cathode",
       vdef: "Điện cực xảy ra phản ứng khử, trong đó các nguyên tử thu được electron.",
       edef: "The electrode where a reduction reaction occurs, in which atoms receive electrons.",
-      exam: "Electrons are released from the heated cathode."
+      exam: "Electrons are released from the heated cathode.",
+      src_link: "https://cambiendoapsuat.vn/cuc-am-cuc-duong-la-gi/#:~:text=C%C3%A1c%20anion%2C%20nguy%C3%AAn%20t%E1%BB%AD%20mang%20%C4%91i%E1%BB%87n%20t%C3%ADch%20%C3%A2m,c%E1%BB%B1c%20d%C6%B0%C6%A1ng%20v%C3%A0%20ch%E1%BA%A3y%20v%E1%BB%81%20ph%C3%ADa%20c%E1%BB%B1c%20%C3%A2m.",
+      src_text: "Cực âm cực dương là gì? Sự khác biệt cực âm và cực dương như thế nào"
     },
     {
       sterm: "Hạt nhân nguyên tử (Nucleus)",
@@ -37,7 +43,9 @@ const TERMS = [
       subpage: "nucleus",
       vdef: "Thành phần nằm ở tâm của nguyên tử, chứa các proton mang điện tích dương và các neutron không mang điện.",
       edef: "A component located at the center of the atom containing positively charged protons and uncharged neutrons.",
-      exam: "Both protons and neutrons are in the nucleus."
+      exam: "Both protons and neutrons are in the nucleus.",
+      src_link: "https://vietjack.com/hoa-hoc-lop-12/hat-nhan-la-gi-lop10dnkn.jsp",
+      src_text: "Hạt nhân là gì (chi tiết nhất)"
     },
     {
       sterm: "Vỏ nguyên tử (Electron shell)",
@@ -47,7 +55,9 @@ const TERMS = [
       subpage: "electron-shell",
       vdef: "Vùng không gian xung quanh hạt nhân, nơi các electron chuyển động.",
       edef: "The region of space surrounding the nucleus where electrons move.",
-      exam: "Electronegativity can change depending on the number of electron shells."
+      exam: "Electronegativity can change depending on the number of electron shells.",
+      src_link: "https://thaytheanh.com/tom-tat-ly-thuyet-ve-vo-nguyen-tu-ngan-gon-de-hieu-va-du-y/#:~:text=D%C6%B0%E1%BB%9Bi%20%C4%91%C3%A2y%20l%C3%A0%20ph%E1%BA%A7n%20t%C3%B3m%20t%E1%BA%AFt%20l%C3%BD%20thuy%E1%BA%BFt,th%C3%A0nh%20c%C3%A1c%20l%E1%BB%9Bp%20%28m%E1%BB%A9c%20n%C4%83ng%20l%C6%B0%E1%BB%A3ng%29%20kh%C3%A1c%20nhau.",
+      src_text: "Tóm tắt lý thuyết về vỏ nguyên tử – ngắn gọn, dễ hiểu và đủ ý - Thầy Thế Anh"
     },
     {
       sterm: "Hạt electron (Electron)",
@@ -57,7 +67,9 @@ const TERMS = [
       subpage: "electron",
       vdef: "Hạt mang điện tích âm (-1), nằm ở vỏ nguyên tử.",
       edef: "A particle carrying a negative charge (-1), located in the atomic electron shell.",
-      exam: "The number of protons equals the number of electrons."
+      exam: "The number of protons equals the number of electrons.",
+      src_link: "",
+      src_text: ""
     },
     {
       sterm: "Hạt proton (Proton)",
@@ -67,7 +79,9 @@ const TERMS = [
       subpage: "proton",
       vdef: "Hạt mang điện tích dương (+1), nằm ở hạt nhân nguyên tử.",
       edef: "A particle carrying a positive charge (+1), located in the atomic nucleus.",
-      exam: "The mass of an atom depends on the number of protons and neutrons."
+      exam: "The mass of an atom depends on the number of protons and neutrons.",
+      src_link: "",
+      src_text: ""
     },
     {
       sterm: "Hạt neutron (Neutron)",
@@ -77,7 +91,9 @@ const TERMS = [
       subpage: "neutron",
       vdef: "Hạt không mang điện tích, nằm ở hạt nhân nguyên tử.",
       edef: "A particle with no electrical charge, located in the atomic nucleus.",
-      exam: "Neutrons don’t have electric charges."
+      exam: "Neutrons don’t have electric charges.",
+      src_link: "",
+      src_text: ""
     },
     {
       sterm: "Chùm hạt alpha (Alpha particle beam)",
@@ -87,7 +103,9 @@ const TERMS = [
       subpage: "alpha-particle-beam",
       vdef: "Dòng chuyển động của nhiều hạt alpha, thường được phát ra từ máy gia tốc hoặc quá trình phân rã phóng xạ; được Rutherford dùng để bắn phá lá vàng và hạt nhân nguyên tử nitrogen.",
       edef: "A stream of multiple alpha particles, typically emitted from particle accelerators or radioactive decay processes, used by Rutherford to bombard gold foil and nitrogen nuclei.",
-      exam: "Alpha particles are emitted from the nucleus of heavy atoms."
+      exam: "Alpha particles are emitted from the nucleus of heavy atoms.",
+      src_link: "https://vi.wikipedia.org/wiki/H%E1%BA%A1t_alpha",
+      src_text: "Chùm hạt alpha"
     },
     {
       sterm: "Cấu tạo rỗng (Hollow structure)",
@@ -97,7 +115,9 @@ const TERMS = [
       subpage: "hollow-structure",
       vdef: "Nguyên tử không đặc khít mà phần lớn thể tích của nó là khoảng không gian trống nằm giữa hạt nhân và lớp vỏ electron.",
       edef: "An atom is not densely packed; rather, the majority of its volume consists of empty space located between the nucleus and the electron shell.",
-      exam: "Atoms have hollow structures."
+      exam: "Atoms have hollow structures.",
+      src_link: "https://vietjack.com/hoa-hoc-10-ct/ly-thuyet-bai-2-thanh-phan-cua-nguyen-tu.jsp",
+      src_text: "Lý thuyết về cấu tạo rỗng trong nguyên tử"
     },
     {
       sterm: "Điện tích dương (Positive charge)",
@@ -107,7 +127,9 @@ const TERMS = [
       subpage: "positive-charge",
       vdef: "Đặc trưng của hạt proton nằm trong hạt nhân nguyên tử; số lượng proton quyết định điện tích dương của hạt nhân.",
       edef: "A characteristic of protons located within an atomic nucleus; the number of protons determines the positive charge of the nucleus.",
-      exam: "Protons have positive charge."
+      exam: "Protons have positive charge.",
+      src_link: "https://baitap365.com/learn-anything/2891-dien-tich-duong/article",
+      src_text: "Điện tích dương là gì"
     },
     {
       sterm: "Điện tích âm (Negative electric charge)",
@@ -117,7 +139,9 @@ const TERMS = [
       subpage: "negative-electric-charge",
       vdef: "Đặc trưng của hạt electron chuyển động ở lớp vỏ nguyên tử.",
       edef: "A characteristic of electrons moving within the electron shells of an atom.",
-      exam: "Electrons have negative charge."
+      exam: "Electrons have negative charge.",
+      src_link: "https://baitap365.com/learn-anything/2910-dien-tich-am/article",
+      src_text: "Điện tích âm"
     },
     {
       sterm: "Điện tích tương đối (Relative electric charge)",
@@ -127,6 +151,8 @@ const TERMS = [
       subpage: "relative-electric-charge",
       vdef: "Giá trị điện tích của một hạt (như proton, electron, neutron hoặc ion) được quy đổi theo đơn vị điện tích nguyên tố.",
       edef: "The electric charge value of a particle (such as a proton, electron, neutron, or ion) expressed in terms of the elementary charge unit.",
-      exam: "Protons have the relative charge of +1."
+      exam: "Protons have the relative charge of +1.",
+      src_link: "https://cognito.org/blog/relative-charge-mass-atomic-numbers-igcse",
+      src_text: "Điện tích tương đối"
     }
 ];

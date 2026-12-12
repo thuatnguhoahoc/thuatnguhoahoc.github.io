@@ -8,8 +8,8 @@
 </head>
 <body>
     <header>
-        <small>Nhóm 3 - 10A1 - Từ điển thuật ngữ ESL môn Hóa</small>
-        <a href="./index.html"><h1 id="title">Từ điển thuật ngữ hóa học</h1></a>
+        <small>Nhóm 3 - 10A1 - THPT CNN - Từ điển thuật ngữ ESL môn Hóa</small>
+        <a href="./index.html"><h1 class="title">Từ điển thuật ngữ hóa học</h1></a>
     </header>
     <main>
         <div class="container">
@@ -28,6 +28,9 @@
         <hr>
         <p style="margin-top: 0px; text-decoration: underline;">Ví dụ:</p>
         <p id="exam"></p>
+        <hr>
+        <p style="margin-top: 0px; text-decoration: underline;">Nguồn tham khảo:</p>
+        <p id="source"></p>
         <a id="return" href="./index.html"><h4>&lt;= quay lại</h4></a>
     </main>
     <script src="terms.js"></script>
@@ -44,6 +47,15 @@
             document.getElementById("pron").textContent = entry.pron;
             document.getElementById("exam").textContent = entry.exam;
             document.getElementById("image").src = "images/" + entry.subpage;
+            if (entry.src_text?.trim().length > 0) {
+              if (entry.src_link?.trim().length > 0) {
+                document.getElementById("source").innerHTML = '<a class="srclink"  href="' + entry.src_link +'" target="_blank" rel="noopener noreferrer"> - ' + entry.src_text + '</a>';
+              } else {
+                document.getElementById("source").textContent = entry.src_text;
+              }
+            } else {
+              document.getElementById("source").textContent = "SGK Hóa học lớp 10";
+            }
         } else {
             document.getElementById("sterm").textContent = "Term not found";
         }
